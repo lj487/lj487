@@ -39,29 +39,34 @@ def collect():
 
 
 def render(rows, dark=False):
-    bg, fg, muted, border, accent = (
-        ("#0d1117", "#f0f6fc", "#9198a1", "#30363d", "#58a6ff") if dark else
-        ("#ffffff", "#1f2328", "#59636e", "#d1d9e0", "#0969da")
+    bg, fg, muted, border, panel = (
+        ("#0C1427", "#F3F6FF", "#B8C5DC", "#344760", "#142239") if dark else
+        ("#F5F8FE", "#17233F", "#435574", "#CAD6E8", "#FFFFFF")
     )
+    accents = ("#70F2CB", "#C5AEFF") if dark else ("#016453", "#5D3CB0")
     out = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="204" viewBox="0 0 720 204" role="img" aria-label="Public project dashboard">',
-        f'<rect x="0.5" y="0.5" width="719" height="203" rx="12" fill="{bg}" stroke="{border}"/>',
-        f'<g font-family="Arial,Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="15" fill="{fg}">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248" role="img" aria-label="Public project activity: stars, forks and latest stable release">',
+        f'<rect x="1" y="1" width="958" height="246" rx="22" fill="{bg}" stroke="{border}" stroke-width="2"/>',
+        f'<g font-family="Arial,sans-serif" fill="{fg}">',
     ]
-    def label(x, y, value, color=fg, size=15, weight="400"):
+
+    def label(x, y, value, color=fg, size=25, weight="400"):
         out.append(f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" font-weight="{weight}">{escape(str(value))}</text>')
-    label(24, 31, "公开项目 / PUBLIC PROJECTS", accent, 15, "600")
-    for x, cn, en in [(24, "仓库", "Repository"), (230, "收藏", "Stars"), (320, "派生", "Forks"), (410, "最新正式版本", "Latest stable release")]:
-        label(x, 60, cn, muted, 13)
-        label(x, 77, en, muted, 12)
+
+    label(42, 45, "PROJECT", muted, 20, "700")
+    label(316, 45, "STARS", muted, 20, "700")
+    label(451, 45, "FORKS", muted, 20, "700")
+    label(594, 45, "LATEST STABLE RELEASE", muted, 20, "700")
     for i, (name, stars, forks, release) in enumerate(rows):
-        y = 118 + i * 44
-        out.append(f'<path d="M24 {y-25} H696" stroke="{border}"/>')
-        label(24, y, name, accent, 16, "600")
-        label(230, y, stars)
-        label(320, y, forks)
+        y = 62 + i * 87
+        accent = accents[i % len(accents)]
+        out.append(f'<rect x="22" y="{y}" width="916" height="73" rx="13" fill="{panel}" stroke="{border}"/>')
+        out.append(f'<rect x="35" y="{y + 23}" width="5" height="27" rx="2.5" fill="{accent}"/>')
+        label(53, y + 47, {"piko": "Piko", "cloudsub": "CloudSub"}.get(name, name), accent, 33, "700")
+        label(316, y + 46, f"{stars:,}", fg, 29, "700")
+        label(451, y + 46, f"{forks:,}", fg, 29, "700")
         tag = str(release)
-        label(410, y, tag if len(tag) <= 32 else tag[:29] + "…", fg, 14)
+        label(594, y + 45, tag if len(tag) <= 24 else tag[:21] + "…", fg, 26, "700")
     out.extend(["</g>", "</svg>"])
     return "\n".join(out) + "\n"
 

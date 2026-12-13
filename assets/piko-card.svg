@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="161" viewBox="0 0 960 161" role="img" aria-labelledby="art-title">
+<title id="art-title">Piko — PIKPAK CLIENT</title>
+
+<defs><linearGradient id="pane"><stop stop-color="#101A2D"/><stop offset="1" stop-color="#10303B"/></linearGradient><pattern id="lines" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#70F2CB" stroke-opacity=".13"/></pattern><clipPath id="r"><rect x="1" y="1" width="958" height="159" rx="20"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect width="960" height="161" fill="url(#pane)"/><path d="M635 0H960V161H575Z" fill="url(#lines)"/>
+<rect x="35" y="37" width="75" height="87" rx="12" fill="#70F2CB" fill-opacity=".12" stroke="#70F2CB" stroke-opacity=".55"/>
+<text x="72" y="93" text-anchor="middle" font-family="monospace" font-size="29" font-weight="bold" fill="#70F2CB">01</text>
+<text x="138" y="85" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#F3F6FF">Piko</text>
+<text x="141" y="125" font-family="monospace" font-size="23" font-weight="700" letter-spacing="1" fill="#70F2CB">PIKPAK CLIENT</text>
+<g fill="none" stroke="#70F2CB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="690" y="32" width="151" height="98" rx="13" fill="#153441"/><path d="M690 56h151m-130-12h2m9 0h2m9 0h2M756 70l26 17-26 17Z"/><path d="M854 79h39m-13-13 13 13-13 13" opacity=".8"/></g>
+</g><rect x="1" y="1" width="958" height="159" rx="20" fill="none" stroke="#70F2CB" stroke-opacity=".4" stroke-width="2"/>
+</svg>
