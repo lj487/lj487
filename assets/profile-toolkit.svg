@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="102" viewBox="0 0 960 102" role="img" aria-label="Toolkit: Kotlin, Python, WebDAV and GitHub Actions">
+<g transform="translate(1,8)">
+<rect width="222" height="86" rx="17" fill="#261F43" stroke="#CDBBFF" stroke-opacity=".58"/>
+<path d="M0 0h24v24H0zm0 24L24 0" transform="translate(18,31)" fill="none" stroke="#CDBBFF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="52" font-family="Arial,sans-serif" font-weight="700" font-size="27" fill="#CDBBFF">Kotlin</text>
+</g>
+<g transform="translate(246,8)">
+<rect width="222" height="86" rx="17" fill="#19354B" stroke="#8CD7FF" stroke-opacity=".58"/>
+<path d="M2 10h20M12 2v20" transform="translate(18,31)" fill="none" stroke="#8CD7FF" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="52" font-family="Arial,sans-serif" font-weight="700" font-size="27" fill="#8CD7FF">Python</text>
+</g>
+<g transform="translate(491,8)">
+<rect width="222" height="86" rx="17" fill="#173A42" stroke="#7BEEE0" stroke-opacity=".58"/>
+<path d="M5 5h14v14H5zM0 12h5m14 0h5" transform="translate(18,31)" fill="none" stroke="#7BEEE0" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="52" font-family="Arial,sans-serif" font-weight="700" font-size="27" fill="#7BEEE0">WebDAV</text>
+</g>
+<g transform="translate(736,8)">
+<rect width="222" height="86" rx="17" fill="#452D29" stroke="#FFD0A5" stroke-opacity=".58"/>
+<path d="M4 12l6 6L22 4" transform="translate(18,31)" fill="none" stroke="#FFD0A5" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="56" y="52" font-family="Arial,sans-serif" font-weight="700" font-size="21" fill="#FFD0A5">GitHub Actions</text>
+</g>
+</svg>
