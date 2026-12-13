@@ -1,4 +1,4 @@
-# LJ487
+![LJ487 · 云端媒体与本地工具](assets/profile-hero.svg)
 
 **让云盘媒体更好用，也让字幕更容易生成。**
 
@@ -6,13 +6,13 @@
 
 ## 精选项目
 
-### Piko · PikPak 客户端
+[![Piko · PikPak 客户端](assets/piko-card.svg)](https://github.com/lj487/piko/releases)
 
 **[下载 Piko](https://github.com/lj487/piko/releases)** · [查看源码](https://github.com/lj487/piko) · [反馈问题](https://github.com/lj487/piko/issues)
 
 浏览、整理和播放 PikPak 网盘里的媒体。基于 [NihilDigit/piko](https://github.com/NihilDigit/piko) 开发的跨平台分支，使用 Kotlin，采用 [AGPL-3.0](https://github.com/lj487/piko/blob/main/LICENSE) 许可。
 
-### CloudSub · 本地字幕生成
+[![CloudSub · 本地字幕生成](assets/cloudsub-card.svg)](https://github.com/lj487/cloudsub#readme)
 
 **[安装与使用](https://github.com/lj487/cloudsub#readme)** · [查看源码](https://github.com/lj487/cloudsub) · [反馈问题](https://github.com/lj487/cloudsub/issues)
 
