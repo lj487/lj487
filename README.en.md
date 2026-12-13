@@ -1,4 +1,4 @@
-# LJ487
+![LJ487 · Cloud media and local tools](assets/profile-hero.svg)
 
 **I build tools for browsing cloud media and generating subtitles.**
 
@@ -6,13 +6,13 @@
 
 ## Featured projects
 
-### Piko · PikPak client
+[![Piko · PikPak client](assets/piko-card.svg)](https://github.com/lj487/piko/releases)
 
 **[Download Piko](https://github.com/lj487/piko/releases)** · [Source code](https://github.com/lj487/piko) · [Report an issue](https://github.com/lj487/piko/issues)
 
 Browse, organize, and play media stored on PikPak. A cross-platform Kotlin fork of [NihilDigit/piko](https://github.com/NihilDigit/piko), licensed under [AGPL-3.0](https://github.com/lj487/piko/blob/main/LICENSE).
 
-### CloudSub · Local subtitle generation
+[![CloudSub · Local subtitle generation](assets/cloudsub-card.svg)](https://github.com/lj487/cloudsub/blob/main/README.en.md)
 
 **[Install and get started](https://github.com/lj487/cloudsub/blob/main/README.en.md)** · [Source code](https://github.com/lj487/cloudsub) · [Report an issue](https://github.com/lj487/cloudsub/issues)
 
